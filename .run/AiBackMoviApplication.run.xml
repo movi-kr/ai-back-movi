@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="AiBackMoviApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="ai-back-movi.main" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.movi.AiBackMoviApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
